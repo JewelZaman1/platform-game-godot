@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3 uid="uid://61pqyck0vqu1"]
+
+[ext_resource type="Script" uid="uid://4ar8tlww1bdq" path="res://scripts/howtoplay.gd" id="1_hsfox"]
+
+[node name="Howtoplay" type="Control"]
+z_index = 2
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.99700004
+offset_bottom = -0.056030273
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hsfox")
+
+[node name="Label" type="Label" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 635.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 50
+text = "How to play:
+Left and right arrow keys or A and D to move
+shift to dash
+Space to jump"
+horizontal_alignment = 1
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.19893533, 0.48853016, 0.58015996, 0.5372549)
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.41900003
+anchor_top = 0.59400004
+anchor_right = 0.58400005
+anchor_bottom = 0.72
+offset_left = 0.31195068
+offset_top = 2.2759705
+offset_right = 0.2319336
+offset_bottom = 1.8799744
+theme_override_font_sizes/font_size = 32
+text = "Start level 1"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
